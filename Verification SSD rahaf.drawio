@@ -1,0 +1,107 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="HXlD6JvcWTLooKErr05T">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="6tzLMCLXZYDr-clUPnOH-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;" value="" vertex="1">
+          <mxGeometry height="360" width="20" x="150" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="6tzLMCLXZYDr-clUPnOH-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value=":system" vertex="1">
+          <mxGeometry height="360" width="100" x="510" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="6tzLMCLXZYDr-clUPnOH-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Verification Body" vertex="1">
+          <mxGeometry height="30" width="110" x="110" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="xPbW5LhXG6lEDDJpN9bB-1" edge="1" parent="1" source="6tzLMCLXZYDr-clUPnOH-1" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="6tzLMCLXZYDr-clUPnOH-2" value="RequestPlotAndClusterLists(Plot_ID,Cluster_ID)">
+          <mxGeometry relative="1" width="80" x="-0.0475" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="424.75" y="160" />
+            </Array>
+            <mxPoint x="290" y="160" as="sourcePoint" />
+            <mxPoint x="370" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xPbW5LhXG6lEDDJpN9bB-2" edge="1" parent="1" source="6tzLMCLXZYDr-clUPnOH-2" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="6tzLMCLXZYDr-clUPnOH-1" value="Send plot and cluster Lists">
+          <mxGeometry relative="1" x="-0.0025" y="20" as="geometry">
+            <mxPoint x="1" as="offset" />
+            <Array as="points">
+              <mxPoint x="460" y="180" />
+            </Array>
+            <mxPoint x="390" y="190" as="sourcePoint" />
+            <mxPoint x="310" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xDhoLx3AgWJ4ibR8Jel0-1" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;" value="Alt" vertex="1">
+          <mxGeometry height="170" width="480" x="100" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="xDhoLx3AgWJ4ibR8Jel0-3" edge="1" parent="1" source="6tzLMCLXZYDr-clUPnOH-1" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="6tzLMCLXZYDr-clUPnOH-2" value="Inspects5%SampleFromEachCluster(Cluster_ID,Plot_ID)">
+          <mxGeometry relative="1" width="80" x="0.0025" as="geometry">
+            <Array as="points">
+              <mxPoint x="439.75" y="220" />
+            </Array>
+            <mxPoint x="320" y="220" as="sourcePoint" />
+            <mxPoint x="400" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xDhoLx3AgWJ4ibR8Jel0-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="&lt;font style=&quot;font-size: 11px;&quot;&gt;[10%of the sample failed]&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="130" x="160" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="xDhoLx3AgWJ4ibR8Jel0-5" edge="1" parent="1" source="6tzLMCLXZYDr-clUPnOH-1" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="6tzLMCLXZYDr-clUPnOH-2" value="SendsFailedClusterList(Cluster_ID,Plot_ID)">
+          <mxGeometry relative="1" width="80" x="-0.0425" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="359.75" y="290" />
+            </Array>
+            <mxPoint x="160" y="290" as="sourcePoint" />
+            <mxPoint x="560" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xDhoLx3AgWJ4ibR8Jel0-6" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="6tzLMCLXZYDr-clUPnOH-1" value="rejects the whole failed clusters and inform farmer">
+          <mxGeometry relative="1" x="-0.0012" y="20" as="geometry">
+            <mxPoint x="1" as="offset" />
+            <Array as="points">
+              <mxPoint x="360" y="310" />
+            </Array>
+            <mxPoint x="560" y="310" as="sourcePoint" />
+            <mxPoint x="160" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xDhoLx3AgWJ4ibR8Jel0-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="&lt;font style=&quot;font-size: 11px;&quot;&gt;[else]&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="150" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="xDhoLx3AgWJ4ibR8Jel0-9" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="SignsAndSendAReportForEachCluster(Cluster_ID,Plot_ID)">
+          <mxGeometry relative="1" width="80" x="-0.0425" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="360" y="360" />
+            </Array>
+            <mxPoint x="160" y="360" as="sourcePoint" />
+            <mxPoint x="560" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xDhoLx3AgWJ4ibR8Jel0-10" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="accepts the cluster , inform farmers and issues redits">
+          <mxGeometry relative="1" x="-0.0012" y="20" as="geometry">
+            <mxPoint x="1" as="offset" />
+            <Array as="points">
+              <mxPoint x="360" y="380" />
+            </Array>
+            <mxPoint x="560" y="380" as="sourcePoint" />
+            <mxPoint x="160" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xDhoLx3AgWJ4ibR8Jel0-11" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Saves the results for each cluster in the season">
+          <mxGeometry relative="1" x="-0.0012" y="20" as="geometry">
+            <mxPoint x="1" as="offset" />
+            <Array as="points">
+              <mxPoint x="360" y="420" />
+            </Array>
+            <mxPoint x="560" y="420" as="sourcePoint" />
+            <mxPoint x="160" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
